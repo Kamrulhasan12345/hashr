@@ -1,0 +1,27 @@
+# Build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Editor and tool caches
+.cache/
+.vscode/
+.idea/
+*.swp
+
+# Submission artifacts
+2405045/
+*.zip
+
+# Program output
+report.txt
+
+# Compiled files
+*.o
+*.a
+*.out
+hashr
